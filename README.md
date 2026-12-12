@@ -30,7 +30,6 @@ mindset:   Clean Architecture · SOLID · Spec-Driven · Harness Engineering
 ```
 
 - 🏗️ I design and evolve backend services with **NestJS / Express / Fastify** and scalable microservices
-- 🧩 I refactor legacy MVC codebases into **Hexagonal Architecture** applying **SOLID** and **Clean Architecture**
 - 📨 I build async pipelines, queues, and background jobs with **Kafka**, **RabbitMQ**, and **AWS SQS**
 - 🗄️ I model and optimize **SQL & NoSQL** databases (PostgreSQL, MongoDB, Redis, Elasticsearch)
 - 🧪 I practice **automated testing**, **code review**, and observability with OpenTelemetry & the ELK Stack
